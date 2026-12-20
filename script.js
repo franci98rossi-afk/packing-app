@@ -65,6 +65,7 @@ tripForm.addEventListener("submit", function (event) {
         days: Number(document.getElementById("days").value),
         climate: document.getElementById("climate").value,
         transport: document.getElementById("transport").value,
+        Crispy: document.getElementById("Crispy").value,
         destinationName: destinationSelect.value === "Altro"
         ? otherDestination.value.trim()
         : destinationSelect.value,
