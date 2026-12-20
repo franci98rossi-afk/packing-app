@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+    --primary: #064b29;
+    --secondary: #588157;
+    --background: #EAE7DC;
+    --surface: #FAF9F6;
+    --text: #26332B;
+    --border: #D5DCD3;
+    --radius: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.5;
+}
+
+.app {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: var(--surface);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1, h2, h3 {
+    color: var(--primary);
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 20px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: var(--secondary);
+}
+
+#backHome,
+#editTrip {
+    background-color: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+#backHome:hover,
+#editTrip:hover {
+    background-color: var(--background);
+}
+
+#otherDestinationField label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+#home {
+    text-align: center;
+    padding: 50px 24px;
+}
+
+#home h1 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+#home p {
+    margin-bottom: 30px;
+}
+
+#tripForm {
+    display: grid;
+    gap: 10px;
+}
+
+#tripForm > label {
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.days-selector {
+    display: grid;
+    grid-template-columns: 50px 1fr 50px;
+    gap: 10px;
+}
+
+.days-selector button {
+    margin: 0;
+    padding: 10px;
+    font-size: 22px;
+}
+
+.days-selector input {
+    text-align: center;
+    min-width: 0;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background-color: white;
+    color: var(--text);
+    font: inherit;
+}
+
+fieldset {
+    min-width: 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin: 15px 0;
+    padding: 15px;
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 6px;
+}
+
+fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+#packingListContainer h3 {
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+#packingListContainer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#packingListContainer li {
+    border-bottom: 1px solid var(--border);
+}
+
+#packingListContainer li:last-child {
+    border-bottom: none;
+}
+
+#packingListContainer label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    cursor: pointer;
+}
+
+#packingListContainer input:checked + span {
+    text-decoration: line-through;
+    color: #777777;
+}
+
+progress {
+    width: 100%;
+    height: 12px;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: var(--border);
+    accent-color: var(--secondary);
+}
+
+progress::-webkit-progress-bar {
+    background-color: var(--border);
+}
+
+progress::-webkit-progress-value {
+    background-color: var(--secondary);
+}
+
+progress::-moz-progress-bar {
+    background-color: var(--secondary);
+}
+
+#progressText {
+    font-size: 14px;
+    text-align: right;
+}
+
+#completionMessage {
+    background-color: #DCE8DF;
+    color: var(--primary);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 20px;
+    white-space: pre-line;
+}
+@media (min-width: 600px) {
+    .app {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    section {
+        padding: 32px;
+    }
+}
+.logo {
+    display: block;
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+#resumeTrip,
+#returnHome {
+    background-color: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+#saveStatus {
+    font-size: 12px;
+    color: var(--secondary);
+    text-align: center;
+}

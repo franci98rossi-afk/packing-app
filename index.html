@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <title>La valigia di Bubi</title>
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <meta name="theme-color" content="#344E41">
+
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <main class="app">
+    
+    <img src="assets/logo.png" alt="" class="logo">
+
+    <section id="home">
+        <h1>Pack with Bubi</h1>
+        <p>Una guida personalizzata per non dimenticarti niente</p>
+
+        <button id="newTrip" type="button">
+            Nuovo viaggio
+        </button>
+
+        <button id="resumeTrip" type="button" hidden>
+            Riprendi ultimo viaggio
+        </button> 
+
+    </section>
+
+    <section id="questionnaire" hidden>
+        <h2>Organizziamo il tuo viaggio</h2>
+
+        <form id="tripForm">
+
+        
+<label for="destination">Dove andrai?</label>
+<select id="destination" name="destination" required>
+    <option value="">Seleziona la destinazione</option>
+    <option value="Castello">Castello</option>
+    <option value="Sestriere">Sestriere</option>
+    <option value="Altro">Altro</option>
+</select>
+
+<div id="otherDestinationField" hidden>
+
+    <label for="otherDestination">
+        Qual è la tua destinazione?
+    </label>
+
+    <input type="text"
+           id="otherDestination"
+           name="otherDestination"
+           placeholder="Es. Londra"
+           disabled>
+
+</div>
+
+<label for="days">Quanti giorni starai via?</label>
+
+<div class="days-selector">
+
+    <button type="button" id="minusDays"
+            aria-label="Diminuisci giorni">−</button>
+
+    <input type="number" id="days" name="days"
+           min="1" step="1" value="1" required>
+
+    <button type="button" id="plusDays"
+            aria-label="Aumenta giorni">+</button>
+
+</div>
+
+<label for="transport">Come andrai?</label>
+<select id="transport" name="transport" required>
+    <option value="">Seleziona il mezzo di trasporto</option>
+    <option value="plane">Aereo</option>
+    <option value="car">Macchina</option>
+    <option value="train">Treno</option>
+    <option value="bus">Autobus</option>
+    <option value="boat">Nave</option>
+</select>
+
+
+<label for="climate">Che clima troverai?</label>
+<select id="climate" name="climate" required>
+    <option value="">Seleziona il clima</option>
+    <option value="hot">Caldo</option>
+    <option value="mild">Mite</option>
+    <option value="cold">Freddo</option>
+</select>
+
+<fieldset>
+    <legend>Sono previste attività?</legend>
+
+    <label>
+        <input type="checkbox" name="activities" value="ski">
+        Sci
+    </label>
+
+    <label>
+        <input type="checkbox" name="activities" value="running">
+        Corsa
+    </label>
+
+    <label>
+        <input type="checkbox" name="activities" value="beach">
+        Mare
+    </label>
+
+    <label>
+        <input type="checkbox" name="activities" value="trekking">
+        Trekking
+    </label>
+
+    <label>
+        <input type="checkbox" name="activities" value="diving">
+        Sub
+    </label>
+</fieldset>
+
+<label for="Crispy">Viene anche Crispy?</label>
+<select id="Crispy" name="Crispy" required>
+    <option value="">Seleziona Si o No</option>
+    <option value="yes">Si</option>
+    <option value="no">No</option>
+</select>
+
+<button type="submit">Continua</button>
+
+
+        <button id="backHome" type="button">
+            Torna alla home
+        </button>
+    </section>
+    <section id="result" hidden>
+
+        <h2 id="tripSummary"></h2>
+
+        <progress id="packingProgress"
+                value="0" max="1"></progress>
+
+        <p id="progressText"></p>
+        <p id="completionMessage"></p>
+        <div id="packingListContainer"></div>
+
+        <button id="editTrip" type="button">
+            Modifica viaggio
+        </button>
+        <button id="returnHome" type="button">
+            Torna alla home
+        </button>
+
+<p id="saveStatus"></p>
+
+    </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+
+</html>
